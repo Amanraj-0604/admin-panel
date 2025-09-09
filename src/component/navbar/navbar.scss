@@ -1,0 +1,54 @@
+@import "../../styles/variables.scss";
+.navbar {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: $soft-bg;
+    .logo{
+        display: flex;
+        align-content: center;
+        font-weight: bold;
+        font-size: 30px;
+        gap: 10px;
+    }
+    .icons {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        .notification{
+
+            position: relative;
+            span{
+                background-color: red;
+                color: white;
+                font-size: 12px;
+                width: 16px;
+                height: 16px;
+                border-radius: 50%;
+                position: absolute;
+                top: -6px;
+                right: -6px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+        .user {
+            display: flex;
+            gap: 10px;
+            img {
+                width: 30px;
+                height: 30px;
+                border-radius: 50%;
+                object-fit: cover;
+            }
+            span{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+    }
+}
